@@ -1,0 +1,34 @@
+<idea-plugin>
+    <id>com.bigeng.writer</id>
+    <name>笔耕 - 小说写作统计</name>
+    <version>1.0.0</version>
+    <vendor>Bigeng</vendor>
+
+    <description><![CDATA[
+    笔耕不辍，记录每一天的写作。<br/>
+    - 实时监听 .md / .txt 编辑，边写边记，无需手动保存<br/>
+    - 净字数变化：写字累加、删字扣回，累计等于文件真实字数<br/>
+    - 月历热力图：一眼看清哪天写了、写了多少（删字以红色呈现）<br/>
+    - 每日字数柱状图 + 本月/累计统计卡片<br/>
+    - 章节文件列表：每个文件的字数与最后修改时间<br/>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="笔耕写作统计"
+                anchor="right"
+                secondary="true"
+                icon="AllIcons.Actions.Commit"
+                factoryClass="com.novelstats.StatsToolWindowFactory"/>
+        <applicationService serviceImplementation="com.novelstats.StatsService"/>
+    </extensions>
+
+    <applicationListeners>
+        <listener class="com.novelstats.SaveListener"
+                  topic="com.intellij.openapi.fileEditor.FileDocumentManagerListener"/>
+        <listener class="com.novelstats.RealtimeStatsListener"
+                  topic="com.intellij.openapi.editor.event.EditorFactoryListener"/>
+    </applicationListeners>
+</idea-plugin>
