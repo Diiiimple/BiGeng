@@ -23,11 +23,13 @@ dependencies {
 intellijPlatform {
     pluginConfiguration {
         id = "com.bigeng.writer"
-        name = "笔耕 - 小说写作统计"
+        name = "BiGeng Novel Stats"
         version = "1.0.0"
-        description = "笔耕不辍，记录每一天的写作。实时统计小说写作（写字累加、删字扣回），含月历热力图、每日字数、月份累计与章节列表。"
+        description = "BiGeng Novel Stats tracks writing progress in real time in PyCharm and other JetBrains IDEs. Monthly calendar heatmap, daily bar chart, net word count changes. All data stays local."
         vendor {
             name = "Bigeng"
+            url = "https://github.com/Diiiimple/BiGeng"
+            email = "2663539758@qq.com"
         }
         ideaVersion {
             // 243 = 2024.3（与本机编译 SDK 一致，保证 API 兼容）

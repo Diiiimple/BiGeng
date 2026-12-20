@@ -1,16 +1,25 @@
 <idea-plugin>
     <id>com.bigeng.writer</id>
-    <name>笔耕 - 小说写作统计</name>
+    <name>BiGeng Novel Stats</name>
     <version>1.0.0</version>
-    <vendor>Bigeng</vendor>
+    <vendor url="https://github.com/Diiiimple/BiGeng" email="2663539758@qq.com">Bigeng</vendor>
 
     <description><![CDATA[
-    笔耕不辍，记录每一天的写作。<br/>
-    - 实时监听 .md / .txt 编辑，边写边记，无需手动保存<br/>
-    - 净字数变化：写字累加、删字扣回，累计等于文件真实字数<br/>
-    - 月历热力图：一眼看清哪天写了、写了多少（删字以红色呈现）<br/>
-    - 每日字数柱状图 + 本月/累计统计卡片<br/>
-    - 章节文件列表：每个文件的字数与最后修改时间<br/>
+    BiGeng Novel Stats tracks writing progress in real time in PyCharm and other JetBrains IDEs.<br/>
+    <br/>
+    Features:<br/>
+    <ul>
+      <li>Real-time word count for Markdown and plain text files - no manual save or refresh needed</li>
+      <li>Net change tracking: writing adds words, deleting subtracts them, undo corrects itself</li>
+      <li>Monthly calendar heatmap showing which days you wrote and how much</li>
+      <li>Daily bar chart plus monthly and cumulative statistics</li>
+      <li>Chapter list with word count and last modified time</li>
+      <li>Counts Chinese characters, punctuation and digits individually; each English word counts as one</li>
+    </ul>
+    <br/>
+    All statistics are stored locally on your machine. No data is collected or uploaded.<br/>
+    <br/>
+    中文名：笔耕 - 小说写作统计。适合用 JetBrains IDE 写小说的作者。
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
